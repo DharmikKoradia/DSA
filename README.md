@@ -6,18 +6,18 @@
 
 | Total Problems | Topics |
 |---|---|
-| 330 | 25 |
+| 332 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (14)
+- [Uncategorized](#uncategorized) (15)
 - [binary search](#binary-search) (30)
 - [bitmasks](#bitmasks) (23)
 - [brute force](#brute-force) (60)
 - [combinatorics](#combinatorics) (10)
-- [constructive algorithms](#constructive-algorithms) (63)
+- [constructive algorithms](#constructive-algorithms) (64)
 - [data structures](#data-structures) (28)
 - [dfs and similar](#dfs-and-similar) (8)
 - [dp](#dp) (30)
@@ -29,7 +29,7 @@
 - [greedy](#greedy) (156)
 - [hashing](#hashing) (2)
 - [implementation](#implementation) (69)
-- [math](#math) (142)
+- [math](#math) (143)
 - [number theory](#number-theory) (42)
 - [schedules](#schedules) (1)
 - [shortest paths](#shortest-paths) (1)
@@ -58,6 +58,7 @@
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2290/D%20-%20Letters%20Down/solution.cpp) |
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.cpp) |
 | 2292D | [Unexpected Precipitation](https://codeforces.com/contest/2292/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2292/D%20-%20Unexpected%20Precipitation/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 
 ### binary search
 
@@ -269,6 +270,7 @@
 | 2254D | [Silhouette](https://codeforces.com/contest/2254/problem/D) | 1300 | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2254/D%20-%20Silhouette/solution.cpp) |
 | 2257C | [Spying on the Beaver](https://codeforces.com/contest/2257/problem/C) | 1200 | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2257/C%20-%20Spying%20on%20the%20Beaver/solution.cpp) |
 | 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.cpp) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 
 ### data structures
 
@@ -791,6 +793,7 @@
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.cpp) |
 | 2274A | [The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2274/A%20-%20The%20Projections%20of%20Paco/solution.cpp) |
 | 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2285/B%20-%20Diverse%20String/solution.cpp) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 
 ### number theory
 
