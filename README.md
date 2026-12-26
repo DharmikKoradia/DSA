@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 335 | 25 |
+| 336 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (17)
+- [Uncategorized](#uncategorized) (18)
 - [binary search](#binary-search) (30)
 - [bitmasks](#bitmasks) (24)
 - [brute force](#brute-force) (60)
@@ -61,6 +61,7 @@
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
+| 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/DharmikKoradia/DSA/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
 
 ### binary search
 
